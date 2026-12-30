@@ -2,7 +2,7 @@
 
 Feature map for the AORebirth server: what works today and what is still to come, for Rubi-Ka and each expansion.
 
-- **Player page:** https://mcandersdk.github.io/aorebirth-roadmap/
+- **Player page:** https://ao-rebirth.github.io/roadmap/
 - **Issues:** each feature is an issue, grouped into epics (sub-issues) and milestones (Baseline or an expansion).
 - **Board:** https://github.com/users/McAndersDK/projects/2
 

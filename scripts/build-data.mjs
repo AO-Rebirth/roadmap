@@ -3,7 +3,7 @@
 import { writeFile, mkdir } from 'node:fs/promises';
 import { dirname } from 'node:path';
 
-const repo = process.env.GITHUB_REPOSITORY || 'McAndersDK/aorebirth-roadmap';
+const repo = process.env.GITHUB_REPOSITORY || 'AO-Rebirth/roadmap';
 const token = process.env.GITHUB_TOKEN;
 const out = process.argv[2] || 'site/data.json';
 
